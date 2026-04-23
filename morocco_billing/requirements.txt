@@ -1,0 +1,45 @@
+# Django 5+
+Django>=5.0,<6.0
+
+# Base de données
+psycopg2-binary>=2.9.9  # PostgreSQL adapter
+
+# PDF Generation (Conforme archivage légal)
+WeasyPrint>=60.0  # Génération PDF HTML/CSS
+reportlab>=4.0.0  # Alternative pour PDF complexes
+
+# Task Queue (optionnel, pour génération PDF asynchrone)
+celery>=5.3.0
+redis>=5.0.0
+
+# Sécurité
+cryptography>=41.0.0  # Chiffrement données sensibles
+python-dotenv>=1.0.0  # Variables d'environnement
+
+# Utilitaires
+python-barcode>=0.15.1  # Codes-barres produits
+Pillow>=10.0.0  # Traitement images
+
+# Monitoring & Logs
+structlog>=23.1.0  # Logging structuré
+django-structlog>=5.0.0
+
+# Développement & Tests
+pytest>=7.4.0
+pytest-django>=4.5.0
+pytest-cov>=4.1.0
+factory-boy>=3.3.0
+flake8>=6.1.0
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.5.0
+django-stubs>=4.2.0
+
+# Déploiement
+gunicorn>=21.2.0  # WSGI server
+uvicorn>=0.23.0  # ASGI server (si needed)
+whitenoise>=6.5.0  # Static files serving
+
+# Backup & Utilities
+django-extensions>=3.2.0  # Commandes utilitaires
+django-filter>=23.0  # Filtrage avancé
